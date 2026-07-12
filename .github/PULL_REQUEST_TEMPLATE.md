@@ -1,6 +1,6 @@
 ## Summary
 
-- 
+-
 
 ## Validation
 
@@ -12,4 +12,3 @@
 
 - [ ] No AI assistance
 - [ ] AI assistance disclosed below
-
