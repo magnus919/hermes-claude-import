@@ -13,6 +13,7 @@ from __future__ import annotations
 import importlib.util
 import json
 import os
+import subprocess
 import sys
 from pathlib import Path
 from typing import Iterator
@@ -27,6 +28,17 @@ def load_module():
     sys.modules[spec.name] = module
     spec.loader.exec_module(module)
     return module
+
+
+def test_cli_help_exits_successfully():
+    result = subprocess.run(
+        [sys.executable, str(SCRIPT_PATH), "--help"],
+        text=True,
+        capture_output=True,
+        check=False,
+    )
+    assert result.returncode == 0
+    assert "Claude.ai data export" in result.stdout
 
 
 # ---------------------------------------------------------------------------
