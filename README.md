@@ -30,8 +30,10 @@ The skill imports through Hermes's `memory` tool, so storage remains the respons
 
 ```bash
 python3 -m pip install -e '.[dev]'
-pytest -q
+python3 -m pytest -q
 ```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for community changes and [AGENTS.md](AGENTS.md) for agent-specific repository guidance.
 
 ## License
 
